@@ -1,0 +1,239 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-image:url("images/bgtravel.jpg");
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+    height: 100vh;
+}
+
+header{
+    padding-top: 10px;
+    background-color: black;
+    background: transparent;
+}
+.navbar{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px 10%;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 25px;
+    color: white;
+    margin-right: auto;
+    
+}
+.navbar ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 10px 15px;
+}
+.navbar ul li a{
+    text-decoration: none;
+   color: white;
+}
+.btn{
+    padding: 12px 25px;
+    font-size: 14px;
+    color: white;
+    background-color: #8B0000;
+    border: none;
+    border-radius: 25px;
+    margin-top: 10px;
+}
+.container{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 180px;
+    color: white;
+}
+.bottom{
+    font-size: 75px;
+}
+.line{
+    color: red;
+    font-weight: bold;
+}
+.comment{
+    margin-top:  200px;
+    display: flex;
+    padding: 50px 20px;
+    background-color: whitesmoke;
+    gap: 60px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.image{
+    height: 80px;
+}
+.des{
+    font-size: 20px;
+    padding-right: 150px;
+}
+.name{
+    margin-top: 20px;
+    padding-right: 150px;
+}
+.events {
+    padding-top: 60px;
+    color: rgb(20, 20, 20);
+    background-color: white;
+    min-height: 100vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;  /* stack heading on top of cards */
+    align-items: center;
+    gap: 40px; /* spacing between title and cards */
+}
+
+.events .intro {
+    text-align: center;
+}
+
+.events-cards {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    flex-wrap: wrap; /* responsive: cards drop below on small screens */
+}
+
+.card {
+    max-width: 400px;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;  /* fixed height */
+    border-radius: 5%;
+    object-fit: cover; /* keeps ratio while filling */
+}
+.card h3{
+    margin-top: 15px; 
+    font-size: 20px; 
+    font-weight: bold; 
+}
+.card p{ 
+    margin-top: 10px; 
+    font-size: 15px; 
+    line-height: 1.6; 
+}
+.button{ 
+    padding: 14px 30px;
+  background: #ff0055;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+    margin-top: 20px; 
+}
+.explore {
+    display: flex;
+    justify-content: center;     
+    align-items: center;
+    padding: 80px;
+    min-height: 80vh;
+    color: white;
+    background-image:url("images/travel.jpg");
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-attachment:fixed; 
+}
+
+.explore-text {
+    width: 50%;                  
+    margin-left: auto;            
+    text-align: left;             
+}
+.title{
+    font-size: 30px;
+}
+.def{
+    margin-top: 20px;
+    font-size: 19px;
+}
+.tours {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 80px;
+  min-height: 100vh;
+  background: #f9f9f9;  
+}
+
+.tours-content {
+  flex: 1;
+  max-width: 500px;
+}
+
+.tours-content h2 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.tours-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 14px 30px;
+  background: #ff0055;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.tours-images {
+  font-size: 0;
+  max-width: 900px;  
+  margin: 0 auto;   
+}
+
+.img-box {
+  display: inline-block;
+  width: 40%;
+  margin: 1%;
+  vertical-align: middle;
+}
+
+.img-box.short img {
+  height: 200px;
+}
+
+.img-box.tall img {
+  height: 350px;
+}
+
+.img-box img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.footer {
+  background-color: #000;  
+  color: #fff;             
+  text-align: center;       
+  padding: 20px 10px;       
+  font-size: 14px;
+  line-height: 2;
+}
+
+
